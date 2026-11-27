@@ -55,7 +55,7 @@ Generated five grayscale frames containing a moving rectangle. Compared compress
 ```bash
 python midi_synthesis.py
 python pcm_lossless.py
-python task2_q11.py
+python mini_demo_compression.py
 python video_compression.py
 ```
 
